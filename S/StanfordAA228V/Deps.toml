@@ -34,3 +34,6 @@ TOML = "fa267f1f-6049-4f14-aa54-33bafae1ed76"
 ["0.1.23-0"]
 Distances = "b4f34e82-e78d-54a5-968a-f98e89d6e8f7"
 Interpolations = "a98d9a8b-a2ab-59e6-89dd-64a1c18fca59"
+
+["0.2.4-0"]
+CRC32c = "8bf52ea8-c179-5cab-976a-9e18b702a9bc"
